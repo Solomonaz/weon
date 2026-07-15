@@ -1,0 +1,137 @@
+{
+  "instructions": [
+    "change the black crop top to a red crop top",
+    "make her smile",
+    "change the white sneakers to brown ankle boots",
+    "add small gold hoop earrings",
+    "change the white trousers to light blue jeans"
+  ],
+  "strategies": {
+    "naive": [
+      {
+        "step": 1,
+        "ssim": 0.9700799462738936,
+        "psnr": 26.326091742358095,
+        "color_delta": 1.6347801685333252,
+        "bg_ssim": 0.985546205296212,
+        "lpips": null
+      },
+      {
+        "step": 2,
+        "ssim": 0.9607403787562133,
+        "psnr": 26.306915936886956,
+        "color_delta": 1.763614296913147,
+        "bg_ssim": 0.9733267135391391,
+        "lpips": null
+      },
+      {
+        "step": 3,
+        "ssim": 0.9313946305895765,
+        "psnr": 21.290586522175786,
+        "color_delta": 2.723856210708618,
+        "bg_ssim": 0.9682594337547511,
+        "lpips": null
+      },
+      {
+        "step": 4,
+        "ssim": 0.9228066336366272,
+        "psnr": 21.132047062163423,
+        "color_delta": 2.888654947280884,
+        "bg_ssim": 0.9616994971596838,
+        "lpips": null
+      },
+      {
+        "step": 5,
+        "ssim": 0.8407052689464812,
+        "psnr": 17.676153398303196,
+        "color_delta": 5.296727180480957,
+        "bg_ssim": 0.9530561982674365,
+        "lpips": null
+      }
+    ],
+    "diff_composite": [
+      {
+        "step": 1,
+        "ssim": 0.9895435680725232,
+        "psnr": 27.424722910045396,
+        "color_delta": 0.8722556233406067,
+        "bg_ssim": 0.9998788563634098,
+        "lpips": null
+      },
+      {
+        "step": 2,
+        "ssim": 0.9861096419226197,
+        "psnr": 27.23460012201514,
+        "color_delta": 0.9255958199501038,
+        "bg_ssim": 0.9946938516291803,
+        "lpips": null
+      },
+      {
+        "step": 3,
+        "ssim": 0.9758522330470694,
+        "psnr": 23.31539237661692,
+        "color_delta": 1.393254041671753,
+        "bg_ssim": 0.9946938516291803,
+        "lpips": null
+      },
+      {
+        "step": 4,
+        "ssim": 0.9755617316015887,
+        "psnr": 23.305808681087534,
+        "color_delta": 1.3990548849105835,
+        "bg_ssim": 0.9946938516291803,
+        "lpips": null
+      },
+      {
+        "step": 5,
+        "ssim": 0.8823699893511204,
+        "psnr": 18.440682948151593,
+        "color_delta": 4.265310764312744,
+        "bg_ssim": 0.9946938516291803,
+        "lpips": null
+      }
+    ],
+    "rebase": [
+      {
+        "step": 1,
+        "ssim": 0.9735362190530835,
+        "psnr": 27.241916178171735,
+        "color_delta": 1.5315172672271729,
+        "bg_ssim": 0.988214998504635,
+        "lpips": null
+      },
+      {
+        "step": 2,
+        "ssim": 0.9612895315708402,
+        "psnr": 27.366880806305875,
+        "color_delta": 1.6349612474441528,
+        "bg_ssim": 0.9666774783960247,
+        "lpips": null
+      },
+      {
+        "step": 3,
+        "ssim": 0.9479501003204844,
+        "psnr": 20.816285427719244,
+        "color_delta": 2.4061594009399414,
+        "bg_ssim": 0.9848684635158743,
+        "lpips": null
+      },
+      {
+        "step": 4,
+        "ssim": 0.936743091858998,
+        "psnr": 20.48954885971326,
+        "color_delta": 2.5488433837890625,
+        "bg_ssim": 0.9823265109101335,
+        "lpips": null
+      },
+      {
+        "step": 5,
+        "ssim": 0.8597596682438994,
+        "psnr": 17.04800827247672,
+        "color_delta": 5.24791145324707,
+        "bg_ssim": 0.9767686603727844,
+        "lpips": null
+      }
+    ]
+  }
+}

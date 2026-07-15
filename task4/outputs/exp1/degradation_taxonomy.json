@@ -1,0 +1,47 @@
+{
+  "per_strategy": {
+    "naive": {
+      "final_ssim": 0.8407052689464812,
+      "min_ssim": 0.8407052689464812,
+      "total_ssim_drop": 0.15929473105351877,
+      "max_single_step_drop": 0.08210136469014595,
+      "worst_edit": 5,
+      "monotonic_decline": true,
+      "final_bg_ssim": 0.9530561982674365,
+      "bg_drop": 0.04694380173256352,
+      "final_color_delta": 5.296727180480957,
+      "psnr_drop": 81.3238466016968
+    },
+    "diff_composite": {
+      "final_ssim": 0.8823699893511204,
+      "min_ssim": 0.8823699893511204,
+      "total_ssim_drop": 0.11763001064887957,
+      "max_single_step_drop": 0.09319174225046822,
+      "worst_edit": 5,
+      "monotonic_decline": true,
+      "final_bg_ssim": 0.9946938516291803,
+      "bg_drop": 0.005306148370819663,
+      "final_color_delta": 4.265310764312744,
+      "psnr_drop": 80.55931705184841
+    },
+    "rebase": {
+      "final_ssim": 0.8597596682438994,
+      "min_ssim": 0.8597596682438994,
+      "total_ssim_drop": 0.14024033175610062,
+      "max_single_step_drop": 0.07698342361509858,
+      "worst_edit": 5,
+      "monotonic_decline": true,
+      "final_bg_ssim": 0.9767686603727844,
+      "bg_drop": 0.023231339627215575,
+      "final_color_delta": 5.24791145324707,
+      "psnr_drop": 81.95199172752328
+    }
+  },
+  "naive_tags": [
+    "COMPOUNDING_DECLINE",
+    "POISON_EDIT",
+    "BACKGROUND_DEGRADE",
+    "COLOR_DRIFT",
+    "SHARPNESS_LOSS"
+  ]
+}

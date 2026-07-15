@@ -1,0 +1,157 @@
+[
+  {
+    "strategy": "baseline",
+    "person": "data/models/mc1_woman_dark.png",
+    "out_path": "outputs\\task3\\mc1_woman_dark\\baseline.png",
+    "face_sim": 0.738029420375824,
+    "skin_de": 9.170654296875,
+    "n_calls": 1,
+    "candidates": [],
+    "vlm_score": null,
+    "vlm_reason": "```json\n{\n  \"score\": 5,\n  \"same\": true,\n  \"drifted\": [],\n  \"reason\": \"The individual in both images is",
+    "face_area_frac": 0.007578965276479721,
+    "failures": [
+      "SKIN_TONE_SHIFT",
+      "SMALL_FACE_SCALE"
+    ]
+  },
+  {
+    "strategy": "strategy_a",
+    "person": "data/models/mc1_woman_dark.png",
+    "out_path": "outputs\\task3\\mc1_woman_dark\\strategy_a.png",
+    "face_sim": 0.7900727987289429,
+    "skin_de": 7.774792671203613,
+    "n_calls": 1,
+    "candidates": [],
+    "vlm_score": 5,
+    "vlm_reason": "The facial features, skin tone, hair, and build are consistent between both images, indicating it is the same individual.",
+    "face_area_frac": 0.008715870790183544,
+    "failures": [
+      "SMALL_FACE_SCALE"
+    ]
+  },
+  {
+    "strategy": "strategy_b",
+    "person": "data/models/mc1_woman_dark.png",
+    "out_path": "outputs\\task3\\mc1_woman_dark\\strategy_b.png",
+    "face_sim": 0.7806054949760437,
+    "skin_de": 5.434229373931885,
+    "n_calls": 3,
+    "candidates": [
+      0.4011342525482178,
+      0.7806054949760437,
+      0.46293842792510986
+    ],
+    "vlm_score": 5,
+    "vlm_reason": "The facial features, skin tone, hair, and build are consistent between both images, indicating it is the same individual.",
+    "face_area_frac": 0.008276754058897495,
+    "failures": [
+      "SMALL_FACE_SCALE"
+    ]
+  },
+  {
+    "strategy": "baseline",
+    "person": "data/models/mc2_woman_light.png",
+    "out_path": "outputs\\task3\\mc2_woman_light\\baseline.png",
+    "face_sim": 0.44942712783813477,
+    "skin_de": 12.81758975982666,
+    "n_calls": 1,
+    "candidates": [],
+    "vlm_score": 5,
+    "vlm_reason": "The facial features, hair, skin tone, and build are consistent between both images, indicating it is the same individual.",
+    "face_area_frac": 0.0038134302012622356,
+    "failures": [
+      "IDENTITY_LOSS",
+      "SKIN_TONE_SEVERE",
+      "SMALL_FACE_SCALE",
+      "METRIC_DISAGREEMENT"
+    ]
+  },
+  {
+    "strategy": "strategy_a",
+    "person": "data/models/mc2_woman_light.png",
+    "out_path": "outputs\\task3\\mc2_woman_light\\strategy_a.png",
+    "face_sim": 0.6546322107315063,
+    "skin_de": 7.105072975158691,
+    "n_calls": 1,
+    "candidates": [],
+    "vlm_score": 5,
+    "vlm_reason": "The facial features, skin tone, hair, and build are consistent between both images, indicating it is the same individual.",
+    "face_area_frac": 0.010617967694997787,
+    "failures": [
+      "SMALL_FACE_SCALE"
+    ]
+  },
+  {
+    "strategy": "strategy_b",
+    "person": "data/models/mc2_woman_light.png",
+    "out_path": "outputs\\task3\\mc2_woman_light\\strategy_b.png",
+    "face_sim": 0.6294445991516113,
+    "skin_de": 13.491781234741211,
+    "n_calls": 3,
+    "candidates": [
+      0.5417603850364685,
+      0.6294445991516113,
+      0.580486536026001
+    ],
+    "vlm_score": 5,
+    "vlm_reason": "The facial features, hair, skin tone, and build are consistent between both images, indicating it is the same individual.",
+    "face_area_frac": 0.007475497666746378,
+    "failures": [
+      "IDENTITY_DRIFT",
+      "SKIN_TONE_SEVERE",
+      "SMALL_FACE_SCALE"
+    ]
+  },
+  {
+    "strategy": "baseline",
+    "person": "data/models/mc3_man_beard.png",
+    "out_path": "outputs\\task3\\mc3_man_beard\\baseline.png",
+    "face_sim": 0.7832785248756409,
+    "skin_de": 6.782296180725098,
+    "n_calls": 1,
+    "candidates": [],
+    "vlm_score": 5,
+    "vlm_reason": "The individual's facial features, skin tone, hair, and build are consistent across both images, indicating they are the same person.",
+    "face_area_frac": 0.01015627570450306,
+    "failures": [
+      "SMALL_FACE_SCALE"
+    ]
+  },
+  {
+    "strategy": "strategy_a",
+    "person": "data/models/mc3_man_beard.png",
+    "out_path": "outputs\\task3\\mc3_man_beard\\strategy_a.png",
+    "face_sim": 0.5585458278656006,
+    "skin_de": 7.990242958068848,
+    "n_calls": 1,
+    "candidates": [],
+    "vlm_score": 5,
+    "vlm_reason": "The individual in both images is unmistakably the same, with consistent facial features, skin tone, hair, and build.",
+    "face_area_frac": 0.008337970823049545,
+    "failures": [
+      "IDENTITY_DRIFT",
+      "SMALL_FACE_SCALE",
+      "METRIC_DISAGREEMENT"
+    ]
+  },
+  {
+    "strategy": "strategy_b",
+    "person": "data/models/mc3_man_beard.png",
+    "out_path": "outputs\\task3\\mc3_man_beard\\strategy_b.png",
+    "face_sim": 0.80922532081604,
+    "skin_de": 7.70763635635376,
+    "n_calls": 3,
+    "candidates": [
+      0.7465071678161621,
+      0.80922532081604,
+      0.7418128252029419
+    ],
+    "vlm_score": 5,
+    "vlm_reason": "The facial features, skin tone, hair, and build are consistent between both images, indicating it is the same individual.",
+    "face_area_frac": 0.009941975586116314,
+    "failures": [
+      "SMALL_FACE_SCALE"
+    ]
+  }
+]

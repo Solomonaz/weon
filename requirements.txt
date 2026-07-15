@@ -1,0 +1,16 @@
+# Core
+requests>=2.31
+python-dotenv>=1.0
+pillow>=10.0
+numpy>=1.24
+
+# Metrics (all run locally, no API cost)
+insightface>=0.7.3      # ArcFace face-identity embeddings
+onnxruntime>=1.16       # backend for insightface
+opencv-python>=4.8
+scikit-image>=0.22      # SSIM / PSNR
+scipy>=1.11             # color-space + distance helpers
+
+# Optional (nice-to-have; code degrades gracefully if missing)
+# lpips>=0.1.4          # perceptual metric (needs torch) -- mainly for Task 4
+matplotlib>=3.7         # result charts

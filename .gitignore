@@ -1,0 +1,17 @@
+# secrets
+.env
+*.key
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# large generated outputs (keep curated examples only)
+outputs/**/raw/
+*.log
+
+# os
+Thumbs.db
+.DS_Store
